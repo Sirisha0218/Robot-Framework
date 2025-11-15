@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.11.7 on darwin)" generated="2025-11-15T15:04:53.137106" rpa="false" schemaversion="5">
+<suite id="s1" name="Crm" source="/Users/molugusirisha/Desktop/RobotTests/crm/tests/crm.robot">
+<test id="s1-t1" name="Log in and Add customer" line="9">
+<kw name="Begin Web Test" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:53.522554" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-15T15:04:53.522280" elapsed="3.200920"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${HOMPEPAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:04:56.725150" elapsed="0.014636"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:56.740644" level="INFO">Clicking link 'id=SignIn'.</msg>
+<arg>${SIGNIN_LINK}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:04:56.740032" elapsed="0.310288"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${LOGINPAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.050694" elapsed="0.012921"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:04:53.521539" elapsed="3.542362"/>
+</kw>
+<kw name="Login with valid credentials" owner="common">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:57.065214" level="INFO">Typing text 'admin@robotframework.com' into text field 'id=email-id'.</msg>
+<arg>${LOGINPAGE_EMAILFIELD}</arg>
+<arg>${LOGIN_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.064852" elapsed="0.193584"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:57.259283" level="INFO">Typing text 'Strongpassword!' into text field 'xpath=//*[@id="password"]'.</msg>
+<arg>${LOGINPAGE_PASSWORDFIELD}</arg>
+<arg>${LOGIN_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.258778" elapsed="0.104898"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:57.364158" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>${LOGINPAGE_SUBMIT}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.363882" elapsed="0.292583"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${LOGINPAGE_LOGINSUCCESSTEXT}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.656839" elapsed="0.320506"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:04:57.064371" elapsed="0.913178"/>
+</kw>
+<kw name="Add a new customer" owner="newcustomer">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:04:57.979437" level="INFO">Clicking link 'id=new-customer'.</msg>
+<arg>${ADDNEWCUSTOMER_LINK}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:04:57.978785" elapsed="2.548881"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${ADDNEWCUSTOMER_PAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:00.527897" elapsed="0.012364"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-15T15:05:03.541215" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-15T15:05:00.540471" elapsed="3.001012"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:04:57.977996" elapsed="5.563759"/>
+</kw>
+<kw name="Fill in the customer form" owner="newcustomer">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:03.543431" level="INFO">Typing text 'testcustomer1@robotframework.com' into text field 'xpath=//*[@id="EmailAddress"]'.</msg>
+<arg>${ADDNEWCUSTOMER_EMAILFIELD}</arg>
+<arg>${ADDNEWCUSTOMER_EMAIL_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:03.542980" elapsed="0.115766"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:03.660464" level="INFO">Typing text 'Jane' into text field 'id=FirstName'.</msg>
+<arg>${ADDNEWCUSTOMER_FIRSTNAME_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_FIRSTNAME_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:03.659277" elapsed="0.124859"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:03.784736" level="INFO">Typing text 'White' into text field 'id=LastName'.</msg>
+<arg>${ADDNEWCUSTOMER_LASTNAME_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_LASTNAME_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:03.784380" elapsed="0.085524"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:03.870379" level="INFO">Typing text 'Dallas' into text field 'xpath=//*[@id="City"]'.</msg>
+<arg>${ADDNEWCUSTOMER_CITY_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_CITY_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:03.870077" elapsed="0.060863"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:03.931390" level="INFO">Selecting options from selection list 'xpath=//*[@id="StateOrRegion"]' by value TX.</msg>
+<arg>${ADDNEWCUSTOMER_STATE_DROPDOWN}</arg>
+<arg>${ADDNEWCUSTOMER_STATE_VALUE}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-11-15T15:05:03.931130" elapsed="0.082858"/>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:04.014673" level="INFO">Selecting 'female' from radio button 'gender'.</msg>
+<arg>${ADDNEWCUSTOMER_GENDER_RADIO_NAME}</arg>
+<arg>${ADDNEWCUSTOMER_GENDER_RADIO_VALUE}</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2025-11-15T15:05:04.014281" elapsed="0.058080"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:03.542364" elapsed="0.530122"/>
+</kw>
+<kw name="Submit customer form" owner="newcustomer">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:04.073247" level="INFO">Clicking button 'xpath=//*[@id="loginform"]/div/div/div/div/form/button'.</msg>
+<arg>${ADDNEWCUSTOMER_SUBMIT_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:04.072992" elapsed="0.063358"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${ADDNEWCUSTOMER_SUCCESSMESSAGE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:04.136525" elapsed="1.503486"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:04.072720" elapsed="1.567432"/>
+</kw>
+<kw name="End Web Test" owner="common">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-15T15:05:05.640787" elapsed="0.180713"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:05.640420" elapsed="0.181302"/>
+</kw>
+<doc>Logging in and creating a new customer</doc>
+<tag>1001</tag>
+<tag>regression</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-15T15:04:53.520785" elapsed="12.301338"/>
+</test>
+<test id="s1-t2" name="User should be able to cancel customer creation after filling the form" line="19">
+<kw name="Begin Web Test" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:05.827381" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-15T15:05:05.825681" elapsed="4.609836"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${HOMPEPAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:10.436547" elapsed="0.013989"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:10.451132" level="INFO">Clicking link 'id=SignIn'.</msg>
+<arg>${SIGNIN_LINK}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:10.450743" elapsed="0.543055"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${LOGINPAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:10.994413" elapsed="0.010316"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:05.824182" elapsed="5.180720"/>
+</kw>
+<kw name="Login with valid credentials" owner="common">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:11.005999" level="INFO">Typing text 'admin@robotframework.com' into text field 'id=email-id'.</msg>
+<arg>${LOGINPAGE_EMAILFIELD}</arg>
+<arg>${LOGIN_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:11.005744" elapsed="0.167310"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:11.173477" level="INFO">Typing text 'Strongpassword!' into text field 'xpath=//*[@id="password"]'.</msg>
+<arg>${LOGINPAGE_PASSWORDFIELD}</arg>
+<arg>${LOGIN_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:11.173226" elapsed="0.095434"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:11.269176" level="INFO">Clicking button 'id=submit-id'.</msg>
+<arg>${LOGINPAGE_SUBMIT}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:11.268845" elapsed="0.312158"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${LOGINPAGE_LOGINSUCCESSTEXT}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:11.582090" elapsed="0.269279"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:11.005289" elapsed="0.846211"/>
+</kw>
+<kw name="Add a new customer" owner="newcustomer">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:11.853024" level="INFO">Clicking link 'id=new-customer'.</msg>
+<arg>${ADDNEWCUSTOMER_LINK}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:11.852569" elapsed="1.505906"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${ADDNEWCUSTOMER_PAGE_TITLE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:13.358768" elapsed="0.012439"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-15T15:05:16.373380" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-15T15:05:13.371415" elapsed="3.002226"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:11.851778" elapsed="4.522120"/>
+</kw>
+<kw name="Fill in the customer form" owner="newcustomer">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.375824" level="INFO">Typing text 'testcustomer1@robotframework.com' into text field 'xpath=//*[@id="EmailAddress"]'.</msg>
+<arg>${ADDNEWCUSTOMER_EMAILFIELD}</arg>
+<arg>${ADDNEWCUSTOMER_EMAIL_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.375246" elapsed="0.130297"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.506634" level="INFO">Typing text 'Jane' into text field 'id=FirstName'.</msg>
+<arg>${ADDNEWCUSTOMER_FIRSTNAME_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_FIRSTNAME_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.505969" elapsed="0.132534"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.639039" level="INFO">Typing text 'White' into text field 'id=LastName'.</msg>
+<arg>${ADDNEWCUSTOMER_LASTNAME_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_LASTNAME_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.638740" elapsed="0.071954"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.711230" level="INFO">Typing text 'Dallas' into text field 'xpath=//*[@id="City"]'.</msg>
+<arg>${ADDNEWCUSTOMER_CITY_FIELD}</arg>
+<arg>${ADDNEWCUSTOMER_CITY_VALUE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.710913" elapsed="0.066857"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.778372" level="INFO">Selecting options from selection list 'xpath=//*[@id="StateOrRegion"]' by value TX.</msg>
+<arg>${ADDNEWCUSTOMER_STATE_DROPDOWN}</arg>
+<arg>${ADDNEWCUSTOMER_STATE_VALUE}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.778026" elapsed="0.095209"/>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.874499" level="INFO">Selecting 'female' from radio button 'gender'.</msg>
+<arg>${ADDNEWCUSTOMER_GENDER_RADIO_NAME}</arg>
+<arg>${ADDNEWCUSTOMER_GENDER_RADIO_VALUE}</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.873747" elapsed="0.057718"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:16.374552" elapsed="0.557029"/>
+</kw>
+<kw name="Cancel addition of new customer" owner="newcustomer">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-11-15T15:05:16.932696" level="INFO">Clicking link '//*[@id="loginform"]/div/div/div/div/form/a'.</msg>
+<arg>${ADDNEWCUSTOMER_CANCEL_LINK}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-15T15:05:16.932257" elapsed="1.298428"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${ADDNEWCUSTOMER_HOME_PAGE}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-15T15:05:18.230939" elapsed="0.009388"/>
+</kw>
+<status status="PASS" start="2025-11-15T15:05:16.931812" elapsed="1.308636"/>
+</kw>
+<doc>Logging in and creating a new customer</doc>
+<tag>1001</tag>
+<tag>regression</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-15T15:05:05.822816" elapsed="12.417854"/>
+</test>
+<doc>Test suite is about CRM application features</doc>
+<status status="PASS" start="2025-11-15T15:04:53.139950" elapsed="25.101383"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">1001</stat>
+<stat pass="2" fail="0" skip="0">regression</stat>
+<stat pass="2" fail="0" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Crm" id="s1" pass="2" fail="0" skip="0">Crm</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
